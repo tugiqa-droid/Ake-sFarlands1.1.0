@@ -103,7 +103,7 @@ public class AkesFarlandsPlugin extends JavaPlugin {
                 World world = activePortalLocation.getWorld();
                 Location center = activePortalLocation.clone().add(0.5, 0.5, 0.5);
 
-                world.spawnParticle(Particle.DUST, center, 35, 1.2, 1.2, 1.2, 0.02, whiteDust);
+                world.spawnParticle(Particle.REDSTONE, center, 35, 1.2, 1.2, 1.2, 0.02, whiteDust);
                 world.spawnParticle(Particle.END_ROD, center, 15, 1.0, 1.2, 1.0, 0.03);
                 world.spawnParticle(Particle.FLASH, center, 1, 0, 0, 0, 0);
 
