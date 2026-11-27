@@ -1,0 +1,13 @@
+name: AkesFarlands
+version: 1.0.0
+main: com.akesfarlands.AkesFarlandsPlugin
+api-version: '1.20'
+commands:
+  farlandsportal:
+    description: Belirtilen X Y Z koordinatinda Farlands portalini acar.
+    usage: /farlandsportal <x> <y> <z>
+    permission: akesfarlands.admin
+permissions:
+  akesfarlands.admin:
+    description: Manuel portal acma yetkisi
+    default: op
